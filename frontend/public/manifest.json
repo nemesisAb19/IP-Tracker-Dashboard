@@ -1,0 +1,9 @@
+{
+  "short_name": "IPicker",
+  "name": "IPicker Traffic Monitor",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#d27742",
+  "background_color": "#fbf7ef"
+}
